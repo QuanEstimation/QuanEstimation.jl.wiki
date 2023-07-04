@@ -2,3 +2,7 @@ Welcome to the QuanEstimation.jl wiki!
 
 # JuliaCN Meetup 2022
 [JuliaCN Meetup 2022](https://www.bilibili.com/video/BV1mG4y1E7ZS/) (in Mandarin)
+
+# Tutorials
+
+[Tutorial 2023](https://github.com/QuanEstimation/tutorial/blob/main/QuanEstimation_turorial_git.pdf)
